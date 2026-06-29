@@ -1,0 +1,11 @@
+{
+  "name": "ai-career-gps-root",
+  "version": "1.0.0",
+  "description": "Root orchestrator for AI Career GPS (Personalized Career Navigation & Job Market Intelligence Platform)",
+  "scripts": {
+    "start": "node run.js",
+    "dev": "node run.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
